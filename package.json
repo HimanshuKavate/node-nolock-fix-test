@@ -1,0 +1,14 @@
+{
+  "name": "node-nolock-fix-test",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "lodash": ">=4.17.15 <4.17.21",
+    "minimist": "^1.2.5",
+    "mkdirp": "^0.5.1"
+  }
+}
